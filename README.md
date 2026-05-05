@@ -182,7 +182,7 @@ Edge Function
 ### 1. Клонувати репозиторій
 
 ```bash
-git clone <your-repo-url>
+git clone https://github.com/sachok11/family-budget-hub-main.git
 cd family-budget-app
 ```
 
@@ -205,9 +205,9 @@ VITE_SUPABASE_URL="https://vghgcrcjzwrixxydlvug.supabase.co"
 ### 4. Запустити застосунок
 
 ```bash
-npx run dev
+npm run dev
 ```
-
+➜  Local:   http://localhost:8080/
 ---
 
 ## 📱 Збірка APK (Android)
